@@ -25,6 +25,7 @@
 ### Highlights
 
 - **5th Place ($25,000), [Meta Global AI Developer Hackathon](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery/2050)**: a finalist in the Indie Developer Track among about 20,000 participants, with Video2URDF, built solo.
+- **1st Place (Gold Prize), Capstone Design II Final Presentations, Korea University (Dec 2026)**: ranked first of 10 projects with [MA-BEMS](https://github.com/SungHyunC/ma-bems-project).
 - **Top Award, KU AI Startup Idea Challenge 2026**: team lead for ROADMINE, which turns dashcam video into anonymized, signed data on rare driving events.
 - **Undergraduate researcher, [IDS Lab](https://ids-ku.github.io/), Korea University**: multi-agent reinforcement learning for air combat.
 
