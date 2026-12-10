@@ -31,6 +31,7 @@
 
 ### Featured projects
 
+- **[hoverslam](https://github.com/SungHyunC/hoverslam)**: flight software in C++20 for a small rocket hopper that lifts off, hovers at 20 m, flies 50 m to a second pad and lands on its engine, tested in software in the loop against a Rust physics simulator, with a Rust voter and ground station. 200/200 landings in turbulent wind passed, all 6,000 flights of the weekly Monte Carlo campaign ended safe, and navigation matches bit for bit in C++, Rust and Python. <sub>C++20 · Rust · TypeScript · Python</sub> [Overview video](https://sunghyunc.github.io/projects/hoverslam/hoverslam-overview.mp4) · [Slides](https://sunghyunc.github.io/projects/hoverslam/slides/)
 - **[Video2URDF](https://github.com/SungHyunC/video2urdf)**: one phone video of an articulated object in, a measured URDF/MJCF robot model out, checked by replaying it in MuJoCo over the video. [Live demo](https://sunghyunc.github.io/video2urdf/)
 - **Air-combat AI**: a PPO F-16 dogfighting agent whose arbitration layer raised its head-on score from 0.39 to 0.88, and a JAX port of JSBSim that trains 7–10× faster for reproducing an IEEE ICA 2025 multi-agent RL paper.
 - **[MA-BEMS](https://github.com/SungHyunC/ma-bems-project)**: six agents run a simulated campus beside a rule-based BMS and cut energy cost by 16.7% in simulation. [Live dashboard](https://sunghyunc.github.io/ma-bems/)
@@ -43,6 +44,8 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/python-dark.svg"><img src="assets/chips/python-light.svg" height="26" alt="Python"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/typescript-dark.svg"><img src="assets/chips/typescript-light.svg" height="26" alt="TypeScript"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/javascript-dark.svg"><img src="assets/chips/javascript-light.svg" height="26" alt="JavaScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/cpp-dark.svg"><img src="assets/chips/cpp-light.svg" height="26" alt="C++"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/rust-dark.svg"><img src="assets/chips/rust-light.svg" height="26" alt="Rust"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/kotlin-dark.svg"><img src="assets/chips/kotlin-light.svg" height="26" alt="Kotlin"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/swift-dark.svg"><img src="assets/chips/swift-light.svg" height="26" alt="Swift"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/csharp-dark.svg"><img src="assets/chips/csharp-light.svg" height="26" alt="C#"></picture>

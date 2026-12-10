@@ -96,6 +96,8 @@ const capHeight = (font, size) => (FONTS[font].tables.os2.sCapHeight / FONTS[fon
 const BRAND = {
   python: ['siPython', '#3776ab', '#6aa9dd'],
   javascript: ['siJavascript', '#d9b800', '#f7df1e'],
+  cplusplus: ['siCplusplus', '#00599c', '#5e97d0'],
+  rust: ['siRust', '#000000', '#ffffff'],
   swift: ['siSwift', '#f05138', '#f05138'],
   pytorch: ['siPytorch', '#ee4c2c', '#ee4c2c'],
   scikitlearn: ['siScikitlearn', '#f7931e', '#f7931e'],
@@ -199,6 +201,8 @@ const CHIPS = {
   python: ['Python', 'python'],
   typescript: ['TypeScript', 'typescript'],
   javascript: ['JavaScript', 'javascript'],
+  cpp: ['C++', 'cplusplus'],
+  rust: ['Rust', 'rust'],
   kotlin: ['Kotlin', 'kotlin'],
   swift: ['Swift', 'swift'],
   csharp: ['C#', 'lucide:hash', ['#9b4f96', '#c27bbd']],
@@ -246,7 +250,7 @@ const CHIPS = {
 // Each row has to fit in 846 px, the README's width on github.com on a wide screen; the build
 // prints the row widths.
 const GROUPS = [
-  ['languages', 'Languages', ['python', 'typescript', 'javascript', 'kotlin', 'swift', 'csharp', 'sql']],
+  ['languages', 'Languages', ['python', 'typescript', 'javascript', 'cpp', 'rust', 'kotlin', 'swift', 'csharp', 'sql']],
   ['ml', 'ML & RL', ['pytorch', 'jax', 'ray-rllib', 'scikit-learn', 'qlora', 'yolo', 'opencv']],
   ['simulation', 'Simulation & 3D', ['jsbsim', 'mujoco', 'sumo', 'isaac-gym', 'blender', 'unreal-engine', 'unity']],
   ['ai', 'AI agents & LLMs', ['langgraph', 'ollama', 'gemini', 'sam-3-1', 'muse-spark', 'mcp', 'kiro']],
