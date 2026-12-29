@@ -34,7 +34,7 @@
 - **[hoverslam](https://github.com/SungHyunC/hoverslam)**: propulsive-landing flight software in C++20 for a small rocket hopper, tested in software-in-the-loop simulation against a Rust 6-DoF simulator. 200/200 simulated landings in turbulent wind, all 6,000 weekly Monte Carlo flights safe, and navigation bit-identical in C++, Rust and Python. [Overview video](https://sunghyunc.github.io/projects/hoverslam/hoverslam-overview.mp4) · [Slides](https://sunghyunc.github.io/projects/hoverslam/slides/)
 - **[Video2URDF](https://github.com/SungHyunC/video2urdf)**: one phone video of an articulated object in, a measured URDF/MJCF robot model out, checked by replaying it in MuJoCo over the video. [Live demo](https://sunghyunc.github.io/video2urdf/)
 - **Air-combat AI**: a PPO F-16 dogfighting agent whose arbitration layer raised its head-on score from 0.39 to 0.88, and a JAX port of JSBSim that trains 7–10× faster for reproducing an IEEE ICA 2025 multi-agent RL paper.
-- **[MA-BEMS](https://github.com/SungHyunC/ma-bems-project)**: six agents run a simulated campus beside a rule-based BMS and cut energy cost by 16.7% in simulation. [Live dashboard](https://sunghyunc.github.io/ma-bems/)
+- **[MA-BEMS](https://github.com/SungHyunC/ma-bems-project)**: six agents run a simulated campus beside a rule-based BMS and cut energy cost by 17.4% in simulation. [Live dashboard](https://sunghyunc.github.io/ma-bems/)
 
 ### Tech stack
 
